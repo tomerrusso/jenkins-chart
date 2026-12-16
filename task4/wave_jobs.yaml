@@ -12,7 +12,7 @@ spec:
       containers:
         - name: one
           image: busybox
-          command: ["sh", "-c", "echo one; sleep 5"]
+          command: ["sh", "-c", "echo one; sleep 15"]
       restartPolicy: Never
   backoffLimit: 1
 ---
@@ -30,7 +30,7 @@ spec:
       containers:
         - name: two
           image: busybox
-          command: ["sh", "-c", "echo two; sleep 5"]
+          command: ["sh", "-c", "echo two; sleep 15"]
       restartPolicy: Never
   backoffLimit: 1
 ---
@@ -48,7 +48,7 @@ spec:
       containers:
         - name: three
           image: busybox
-          command: ["sh", "-c", "echo three; sleep 5"]
+          command: ["sh", "-c", "echo three; sleep 15"]
       restartPolicy: Never
   backoffLimit: 1
 ---
@@ -66,7 +66,7 @@ spec:
       containers:
         - name: four
           image: busybox
-          command: ["sh", "-c", "echo four; sleep 5"]
+          command: ["sh", "-c", "echo four; sleep 15"]
       restartPolicy: Never
   backoffLimit: 1
 ---
@@ -84,7 +84,7 @@ spec:
       containers:
         - name: five
           image: busybox
-          command: ["sh", "-c", "echo five; sleep 5"]
+          command: ["sh", "-c", "echo five; sleep 15"]
       restartPolicy: Never
   backoffLimit: 1
 ---
@@ -102,6 +102,6 @@ spec:
       containers:
         - name: six
           image: busybox
-          command: ["sh", "-c", "echo six; sleep 5"]
+          command: ["sh", "-c", "echo six; sleep 15"]
       restartPolicy: Never
   backoffLimit: 1
